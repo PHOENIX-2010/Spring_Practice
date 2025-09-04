@@ -1,0 +1,7 @@
+2025-08-23 13:16:06.190104-04:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]EMPLOYEE \000d\000aEMPLOYEE"; expected "EXPLAIN, EXECUTE"; SQL statement:
+EMPLOYEE 
+EMPLOYEE [42001-232]
+2025-08-23 13:16:14.316695-04:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]EMPLOYEE"; expected "EXPLAIN, EXECUTE"; SQL statement:
+EMPLOYEE [42001-232]

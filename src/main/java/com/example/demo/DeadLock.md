@@ -1,6 +1,6 @@
 
 > What is Thread?
-- Thread is the smallest unit of processes which executes independently within the program, JVM allows an application multiple threads of execution concurrently.
+- Thread is the smallest unit of processes which executes independently within the program, JVM(Java Virtual Machine) allows an application multiple threads of execution concurrently.
 
 > What is wait(), notify(), and join() methods and how they work?
 - wait(): The wait() method causes the current thread to pause until another thread calls notify() or notifyAll() on the same object. it must be called from within a synchronized block or method to acquire the monitor lock.
